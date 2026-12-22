@@ -1,0 +1,1486 @@
+{
+  "fecha": "2026-12-21 America/Bogota",
+  "herramienta": "rea-agents@7.1.0",
+  "release_observado": "acc8b8135de9adc3edca",
+  "tipo_captura": "GET públicos de archivos de texto, revisión DOM local inerte y observación interactiva previa de Stray; no HAR",
+  "inventario_por_extension": {
+    ".html": 26,
+    ".js": 111,
+    ".css": 38
+  },
+  "rea_estructura": {
+    "id_evidencia": "ev_88984cd350711bda78ea566e78ad6ffaa74c1c6e9ff86d6039d5527b25dc98dc",
+    "estadisticas": {
+      "relevant_files": 137,
+      "nested_asar_containers": 0,
+      "text_bytes_read": 2278438,
+      "invalid_utf8_files": 0,
+      "parsed_javascript_files": 111,
+      "skipped_javascript_files": 0,
+      "visited_ast_nodes": 267026,
+      "findings": 593,
+      "modules": 0,
+      "parse_failures": 0
+    },
+    "rutas": {
+      "sources_seen": 111,
+      "sources_retained": 111,
+      "route_patterns": 0,
+      "occurrences": 0,
+      "unanchored_literals_excluded": 0
+    }
+  },
+  "navegador_offline": [
+    {
+      "documento": "index.html",
+      "titulo": "PS5 Game Launcher",
+      "video": 0,
+      "canvas": 1,
+      "scripts": 5,
+      "css": 12,
+      "formularios": 0
+    },
+    {
+      "documento": "simulations/stray/index.html",
+      "titulo": "Stray — unofficial browser simulation",
+      "video": 1,
+      "canvas": 0,
+      "scripts": 2,
+      "css": 1,
+      "formularios": 0
+    },
+    {
+      "documento": "validationindex.html",
+      "titulo": "verification",
+      "video": 1,
+      "canvas": 0,
+      "scripts": 2,
+      "css": 1,
+      "formularios": 0
+    }
+  ],
+  "observacion_navegador_anterior": {
+    "titulo": "Stray",
+    "duracion_segundos": 45.014,
+    "reproductor": [
+      1363,
+      767
+    ],
+    "muestras_segundos": [
+      26.57761,
+      33.503253,
+      39.526477
+    ],
+    "destino_observado": "verificacion",
+    "validacion_completada": false
+  },
+  "catalogo": [
+    {
+      "titulo": "Stray",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "572c407481b85ecdfbdd551b03a5b4c13231c7d13dabcfbf71ced9780e67d393",
+          "mp4": 2,
+          "video": 39,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": true,
+      "video": 1,
+      "canvas": 0
+    },
+    {
+      "titulo": "ASTRO BOT",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "b190b4e904f672e3fd1888c1e2be386bf73fd0b2fc2f6b0def751b43f5cd5b20",
+          "mp4": 0,
+          "video": 48,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": true,
+      "video": 1,
+      "canvas": 0
+    },
+    {
+      "titulo": "Uncharted 4: A Thief’s End — PS4",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "2a7c11b8c8965b6bf93fdd38b3c712caf870df8317827318c3c3ce19fcbc782a",
+          "mp4": 2,
+          "video": 39,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": true,
+      "video": 1,
+      "canvas": 0
+    },
+    {
+      "titulo": "Marvel’s Spider-Man: Miles Morales",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "b58bc8d67a8545975c4f7b20ed91f97d46939ac98cb788d4314844338423f7d5",
+          "mp4": 0,
+          "video": 49,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": true,
+      "video": 1,
+      "canvas": 0
+    },
+    {
+      "titulo": "Assassin’s Creed Shadows",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "e6388c881bbcaccacd3476a59fb02fedf38cf99ac41044d7a6d63218052a06f6",
+          "mp4": 2,
+          "video": 39,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": true,
+      "video": 1,
+      "canvas": 0
+    },
+    {
+      "titulo": "Gran Turismo 7",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "0db912bf768b65cc8de42db28af71a369625e78d5b5cafa8a406851968b155aa",
+          "mp4": 0,
+          "video": 48,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": true,
+      "video": 1,
+      "canvas": 0
+    },
+    {
+      "titulo": "Ghost of Yōtei",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "8d2e703f35295354155dad9c7c51b673530c0cdb632dca7e546842092f4575c0",
+          "mp4": 2,
+          "video": 29,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": false,
+      "video": 1,
+      "canvas": 0
+    },
+    {
+      "titulo": "NBA 2K27",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "a8af9d6e69ca6c22de816c8ddef0aa92ece465ea0ea443f35512ade85be30dd2",
+          "mp4": 3,
+          "video": 48,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": true,
+      "video": 1,
+      "canvas": 0
+    },
+    {
+      "titulo": "Roblox",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "420f61bba316035dc1cef6ffd9f4123c94059be93451fb23d954490ac26ee0b6",
+          "mp4": 2,
+          "video": 44,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": true,
+      "video": 1,
+      "canvas": 0
+    },
+    {
+      "titulo": "Minecraft",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "17789c418c0c4159b0ba504638e4f73396b6ff2f8a339654cc740f29606343a1",
+          "mp4": 2,
+          "video": 40,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": true,
+      "video": 1,
+      "canvas": 0
+    },
+    {
+      "titulo": "The Last of Us Part II Remastered",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "009bb42e84b6f7cc32645a44b0abef6586b0230d725e46a24972fbd51fadd222",
+          "mp4": 2,
+          "video": 38,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": true,
+      "video": 1,
+      "canvas": 0
+    },
+    {
+      "titulo": "Marvel's Spider-Man 2",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "6728b195fcf6a2bf83d2d89626b6ad3c237e270eb00a8fc5722ee88c98cb01e5",
+          "mp4": 2,
+          "video": 38,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": true,
+      "video": 1,
+      "canvas": 0
+    },
+    {
+      "titulo": "Elden Ring",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "82622d52a010da161605935dcc50dbd82e11ddfd33083231a42a28f6bd20639d",
+          "mp4": 2,
+          "video": 44,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": true,
+      "video": 1,
+      "canvas": 0
+    },
+    {
+      "titulo": "Hogwarts Legacy",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "89d0851d9aa2bfcebac2be63716980cc116cf509f18f009f872c0a6eb05c2c1c",
+          "mp4": 4,
+          "video": 51,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": true,
+      "video": 1,
+      "canvas": 0
+    },
+    {
+      "titulo": "Grand Theft Auto V",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "66559c9f997bb77be46761e89dd9f470a1168c66de71096c3ea1c06073a22cb7",
+          "mp4": 0,
+          "video": 38,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": false,
+      "video": 1,
+      "canvas": 0
+    },
+    {
+      "titulo": "God of War Ragnarök",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "581a8d7e42109760fd8b8ded303c080d8e93b86acdb7efbe9421939579addebd",
+          "mp4": 0,
+          "video": 37,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": true,
+      "video": 1,
+      "canvas": 0
+    },
+    {
+      "titulo": "Forza Horizon 6",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "21610958766c716077f761d8f21a7c0c6d0297456113b8bf6cd4e66afd1b84bd",
+          "mp4": 0,
+          "video": 24,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": true,
+      "video": 1,
+      "canvas": 0
+    },
+    {
+      "titulo": "Forza Horizon 5",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "7906d637f2093bf60f6085fd7ee7d8cd46885253448eae18208dd7358829daf6",
+          "mp4": 0,
+          "video": 4,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        },
+        {
+          "archivo": "playback-probe.js",
+          "sha256": "569b72288c01910eb2a382141b48f514fc1666f03de9feab487dc2975b1f810f",
+          "mp4": 0,
+          "video": 1,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": true,
+      "video": 2,
+      "canvas": 0
+    },
+    {
+      "titulo": "Cyberpunk 2077",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "75ae0b99e22de1a747bdda27dbcf4e74b2ef5b8a149852a976c3b5b13b21c3e6",
+          "mp4": 1,
+          "video": 11,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": true,
+      "video": 1,
+      "canvas": 0
+    },
+    {
+      "titulo": "Black Myth: Wukong",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "604f99a2adee6e50ccbfbb631d122bfe5b6bae79e57668675f31b0dabaf24a5e",
+          "mp4": 3,
+          "video": 33,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": true,
+      "video": 1,
+      "canvas": 0
+    },
+    {
+      "titulo": "Battlefield 6",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "3c6351ca4b0e8262cb2ce501b8b836ef73a163d26103334d485ee84f503e228a",
+          "mp4": 0,
+          "video": 46,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": true,
+      "video": 1,
+      "canvas": 0
+    },
+    {
+      "titulo": "EA Sports FC 27",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "7043cc16e94e8b64b0d388c54fed53d832c1d23c04efcd3ee7cc94d287950402",
+          "mp4": 2,
+          "video": 28,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": false,
+      "video": 1,
+      "canvas": 0
+    },
+    {
+      "titulo": "Grand Theft Auto VI",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "video-app.js",
+          "sha256": "875e0c17e4d6be89eade77bb9459cb5799406544313632a041f0ae0e09a6357e",
+          "mp4": 0,
+          "video": 29,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": true,
+      "video": 1,
+      "canvas": 0
+    },
+    {
+      "titulo": "Red Dead Redemption 2",
+      "html": true,
+      "scripts": [
+        {
+          "archivo": "app.js",
+          "sha256": "0652b16b793b50a2b8ec24e78a71ecd5aeb6b8a320599f62f56e3e340b669755",
+          "mp4": 0,
+          "video": 35,
+          "webassembly": false,
+          "webrtc": false,
+          "websocket": false,
+          "webgl": false
+        }
+      ],
+      "titulo_html": true,
+      "video": 1,
+      "canvas": 0
+    }
+  ],
+  "marcadores_lexicos": {
+    "WebAssembly": {
+      "archivos": 0,
+      "archivos_de_logica_simulaciones": 0
+    },
+    "\\.wasm": {
+      "archivos": 0,
+      "archivos_de_logica_simulaciones": 0
+    },
+    "RTCPeerConnection": {
+      "archivos": 0,
+      "archivos_de_logica_simulaciones": 0
+    },
+    "WebSocket": {
+      "archivos": 0,
+      "archivos_de_logica_simulaciones": 0
+    },
+    "navigator\\.gpu": {
+      "archivos": 0,
+      "archivos_de_logica_simulaciones": 0
+    },
+    "WebGL": {
+      "archivos": 7,
+      "archivos_de_logica_simulaciones": 0
+    },
+    "MediaSource": {
+      "archivos": 2,
+      "archivos_de_logica_simulaciones": 2
+    },
+    "getGamepads": {
+      "archivos": 27,
+      "archivos_de_logica_simulaciones": 22
+    },
+    "localStorage": {
+      "archivos": 3,
+      "archivos_de_logica_simulaciones": 0
+    },
+    "fetch\\s*\\(": {
+      "archivos": 31,
+      "archivos_de_logica_simulaciones": 21
+    }
+  },
+  "inventario": [
+    {
+      "archivo": "index.html",
+      "bytes": 4532,
+      "sha256": "040c0fcb9b0ca84c759878181628bce8892475265c0e0b5017363ea89b86e9a8"
+    },
+    {
+      "archivo": "js/gamesimu-ga4-v1.js",
+      "bytes": 6721,
+      "sha256": "0edd6d9fc13f6521ce8b42003d9f16fbbc9f9d57f60d50046bc66b7137f5ba1b"
+    },
+    {
+      "archivo": "simulations/assassins-creed-shadows/index.html",
+      "bytes": 1015,
+      "sha256": "8dde4d162aa99d56c1c4b99cf20e6bcd922771c3174f8d57899e1d205adee20d"
+    },
+    {
+      "archivo": "simulations/assassins-creed-shadows/logic/app.css",
+      "bytes": 790,
+      "sha256": "73e84083cecfe2a2e011b73c92ea453955ab330cf43428a809b9cad4cfc9e53b"
+    },
+    {
+      "archivo": "simulations/assassins-creed-shadows/logic/app.js",
+      "bytes": 5631,
+      "sha256": "e6388c881bbcaccacd3476a59fb02fedf38cf99ac41044d7a6d63218052a06f6"
+    },
+    {
+      "archivo": "simulations/astro-bot/index.html",
+      "bytes": 921,
+      "sha256": "103f5ca2cda4c555cd0132bf01c83adb690efdb82ae03c3b1ac8ad122b40a259"
+    },
+    {
+      "archivo": "simulations/astro-bot/logic/app.css",
+      "bytes": 790,
+      "sha256": "73e84083cecfe2a2e011b73c92ea453955ab330cf43428a809b9cad4cfc9e53b"
+    },
+    {
+      "archivo": "simulations/astro-bot/logic/app.js",
+      "bytes": 12389,
+      "sha256": "b190b4e904f672e3fd1888c1e2be386bf73fd0b2fc2f6b0def751b43f5cd5b20"
+    },
+    {
+      "archivo": "simulations/battlefield-6/index.html",
+      "bytes": 987,
+      "sha256": "9df5afa47e1eadff7ab89667da8c9dc1f8ba3971949f6fde01d500feeba00023"
+    },
+    {
+      "archivo": "simulations/battlefield-6/logic/app.css",
+      "bytes": 738,
+      "sha256": "47fa42f63ffa4e10834a1e57f3573cfef236cc5d4c74c1ee1e428d8c02f0e162"
+    },
+    {
+      "archivo": "simulations/battlefield-6/logic/app.js",
+      "bytes": 10249,
+      "sha256": "3c6351ca4b0e8262cb2ce501b8b836ef73a163d26103334d485ee84f503e228a"
+    },
+    {
+      "archivo": "simulations/black-myth-wukong/index.html",
+      "bytes": 1088,
+      "sha256": "a18ed538d5b0e02deda346f4a298ca79bb7d8ba57a4cc4f67cb79c074fd779c1"
+    },
+    {
+      "archivo": "simulations/black-myth-wukong/logic/app.css",
+      "bytes": 745,
+      "sha256": "47ab8f8799ea9e659567fa6cbd41f4971c5694abf3c6e39b188b46b88d24f6f2"
+    },
+    {
+      "archivo": "simulations/black-myth-wukong/logic/app.js",
+      "bytes": 11683,
+      "sha256": "604f99a2adee6e50ccbfbb631d122bfe5b6bae79e57668675f31b0dabaf24a5e"
+    },
+    {
+      "archivo": "simulations/cyberpunk-2077/index.html",
+      "bytes": 1051,
+      "sha256": "ab636f555e95048b0064ccc40e29b53bcd7c3957599151bac46d481d655fadb8"
+    },
+    {
+      "archivo": "simulations/cyberpunk-2077/logic/app.css",
+      "bytes": 764,
+      "sha256": "9484ec2e4d2d7ae954af480a2cfb63818d572c0072aaaa632163c0e96f5d54a7"
+    },
+    {
+      "archivo": "simulations/cyberpunk-2077/logic/app.js",
+      "bytes": 26565,
+      "sha256": "75ae0b99e22de1a747bdda27dbcf4e74b2ef5b8a149852a976c3b5b13b21c3e6"
+    },
+    {
+      "archivo": "simulations/ea-sports-fc-27/index.html",
+      "bytes": 1491,
+      "sha256": "7f17a6cd75b52e29a16d578edd7f454d111ea4217b0c42ead3d556e49f1a0606"
+    },
+    {
+      "archivo": "simulations/ea-sports-fc-27/logic/app.js",
+      "bytes": 14327,
+      "sha256": "7043cc16e94e8b64b0d388c54fed53d832c1d23c04efcd3ee7cc94d287950402"
+    },
+    {
+      "archivo": "simulations/ea-sports-fc-27/logic/base-engine.js",
+      "bytes": 6481,
+      "sha256": "a77eb0abdde59c59897f304a1b621da1703fc7eb34a3dc889e9e9cd221954aaf"
+    },
+    {
+      "archivo": "simulations/ea-sports-fc-27/logic/base-style.css",
+      "bytes": 1106,
+      "sha256": "f49846d3b4ad622e3808854779d0662d915f9e42b2886bc1eaefbe13fcb63987"
+    },
+    {
+      "archivo": "simulations/ea-sports-fc-27/logic/input.js",
+      "bytes": 3668,
+      "sha256": "e75d2752b55c3b9033800c56a74228a1f8fff960eb677fc0a856b2101e629679"
+    },
+    {
+      "archivo": "simulations/ea-sports-fc-27/logic/interface.css",
+      "bytes": 2640,
+      "sha256": "3adfbc24c9e8cf646d01537443e0afde9e902cda09a81ce74572f2a3fb855e7d"
+    },
+    {
+      "archivo": "simulations/ea-sports-fc-27/logic/state.js",
+      "bytes": 2627,
+      "sha256": "58fcd7c217b861972f0a04246494ceb15ca41cb8ea079b24272cf4f540ea7afa"
+    },
+    {
+      "archivo": "simulations/ea-sports-fc-27/logic/viewport.css",
+      "bytes": 599,
+      "sha256": "a419bb0352a78118fa2f2ce1714d8341572994a15a2712bb7d261bd10fc69e11"
+    },
+    {
+      "archivo": "simulations/elden-ring/index.html",
+      "bytes": 831,
+      "sha256": "74135d60cebfd78ac34decb7532190fd2f40c7a60c7b36f4a66bc5422d4000cd"
+    },
+    {
+      "archivo": "simulations/elden-ring/logic/app.css",
+      "bytes": 720,
+      "sha256": "0f0ab9acc6f4febc3bf3adee53e4fb6c2433f3d68dd447d394c4600523046172"
+    },
+    {
+      "archivo": "simulations/elden-ring/logic/app.js",
+      "bytes": 15925,
+      "sha256": "82622d52a010da161605935dcc50dbd82e11ddfd33083231a42a28f6bd20639d"
+    },
+    {
+      "archivo": "simulations/forza-horizon-5/index.html",
+      "bytes": 1324,
+      "sha256": "b7fa8b498626fb6accb0f85931f3c8145ef834d2258485334371d8e9aa85e0f0"
+    },
+    {
+      "archivo": "simulations/forza-horizon-5/logic/app.css",
+      "bytes": 753,
+      "sha256": "7f757ec0854590d14e5450b4e91d57151eca88b52b25368ebf03a17f38daf7a0"
+    },
+    {
+      "archivo": "simulations/forza-horizon-5/logic/app.js",
+      "bytes": 19221,
+      "sha256": "7906d637f2093bf60f6085fd7ee7d8cd46885253448eae18208dd7358829daf6"
+    },
+    {
+      "archivo": "simulations/forza-horizon-5/logic/playback-probe.js",
+      "bytes": 1262,
+      "sha256": "569b72288c01910eb2a382141b48f514fc1666f03de9feab487dc2975b1f810f"
+    },
+    {
+      "archivo": "simulations/forza-horizon-6/index.html",
+      "bytes": 1017,
+      "sha256": "9577b819215d9ced1bcb05dc9d8e193c9682a2145f6070a23baed7c894db027e"
+    },
+    {
+      "archivo": "simulations/forza-horizon-6/logic/app.css",
+      "bytes": 683,
+      "sha256": "7a8b28853aa0f769ff0f266c5f07c21c25ba20eb40259103999629ceb242464d"
+    },
+    {
+      "archivo": "simulations/forza-horizon-6/logic/app.js",
+      "bytes": 6387,
+      "sha256": "21610958766c716077f761d8f21a7c0c6d0297456113b8bf6cd4e66afd1b84bd"
+    },
+    {
+      "archivo": "simulations/ghost-of-yotei/index.html",
+      "bytes": 928,
+      "sha256": "a96f49fcb4932425a0593386cb55239c97d954ec4ccd1d76a9d9c167aeffa5b0"
+    },
+    {
+      "archivo": "simulations/ghost-of-yotei/logic/app.css",
+      "bytes": 724,
+      "sha256": "dfd6fd63d5ebc768902e1493900b75065d70fd477a073d968513de05d4081a88"
+    },
+    {
+      "archivo": "simulations/ghost-of-yotei/logic/app.js",
+      "bytes": 4043,
+      "sha256": "8d2e703f35295354155dad9c7c51b673530c0cdb632dca7e546842092f4575c0"
+    },
+    {
+      "archivo": "simulations/god-of-war-ragnarok/index.html",
+      "bytes": 1035,
+      "sha256": "cda12ee1dcb9a6a2c8f2b689d0992c607cbc093ce2bbf72d0cf6d7ce48715179"
+    },
+    {
+      "archivo": "simulations/god-of-war-ragnarok/logic/app.css",
+      "bytes": 683,
+      "sha256": "7a8b28853aa0f769ff0f266c5f07c21c25ba20eb40259103999629ceb242464d"
+    },
+    {
+      "archivo": "simulations/god-of-war-ragnarok/logic/app.js",
+      "bytes": 19413,
+      "sha256": "581a8d7e42109760fd8b8ded303c080d8e93b86acdb7efbe9421939579addebd"
+    },
+    {
+      "archivo": "simulations/gran-turismo-7/index.html",
+      "bytes": 940,
+      "sha256": "4baa08bdf4fc1e507c1faa57aaed4d131d1d65ccbb47a518a79d28a8f8d8fd93"
+    },
+    {
+      "archivo": "simulations/gran-turismo-7/logic/app.css",
+      "bytes": 788,
+      "sha256": "ad4961cb156377b71bcce6a0b619d2d36bac75b53ab24824a3b5ecf58b0d7c4c"
+    },
+    {
+      "archivo": "simulations/gran-turismo-7/logic/app.js",
+      "bytes": 12744,
+      "sha256": "0db912bf768b65cc8de42db28af71a369625e78d5b5cafa8a406851968b155aa"
+    },
+    {
+      "archivo": "simulations/grand-theft-auto-v/index.html",
+      "bytes": 1028,
+      "sha256": "1cb7e423d0b31f8dd3e2ca46c6860acb14cd526ac3420820d7d2d3a703b92ed5"
+    },
+    {
+      "archivo": "simulations/grand-theft-auto-v/logic/app.css",
+      "bytes": 477,
+      "sha256": "3b6d24cc8dd549f2272f84a236bc3f901cc45e8feee0fc8e74558a0eccf21d83"
+    },
+    {
+      "archivo": "simulations/grand-theft-auto-v/logic/app.js",
+      "bytes": 6287,
+      "sha256": "66559c9f997bb77be46761e89dd9f470a1168c66de71096c3ea1c06073a22cb7"
+    },
+    {
+      "archivo": "simulations/grand-theft-auto-vi/index.html",
+      "bytes": 1282,
+      "sha256": "4ca7a45718563d24050cc4f11f21e9a6beae474163a657b2b0f5449250005ae4"
+    },
+    {
+      "archivo": "simulations/grand-theft-auto-vi/logic/media-loader.js",
+      "bytes": 8431,
+      "sha256": "fe19853f280e58daf7945fe32d7a188584b654f462e7bc0d7b6b36729888fd62"
+    },
+    {
+      "archivo": "simulations/grand-theft-auto-vi/logic/video-app.js",
+      "bytes": 26381,
+      "sha256": "875e0c17e4d6be89eade77bb9459cb5799406544313632a041f0ae0e09a6357e"
+    },
+    {
+      "archivo": "simulations/grand-theft-auto-vi/logic/video-interface.css",
+      "bytes": 944,
+      "sha256": "98d15f3ba3437231e1975e8163a68796afc1277d87cdc6caca4448e78a8a3a05"
+    },
+    {
+      "archivo": "simulations/hogwarts-legacy/index.html",
+      "bytes": 741,
+      "sha256": "31e0336c8ce55faa337c8d04e470214fe70e89ef86d3e765e649e1ad96366023"
+    },
+    {
+      "archivo": "simulations/hogwarts-legacy/logic/app.css",
+      "bytes": 702,
+      "sha256": "d4c7912f475db004081960f33007d923c243ce584a451ec7e3bed7503ced0bea"
+    },
+    {
+      "archivo": "simulations/hogwarts-legacy/logic/app.js",
+      "bytes": 13403,
+      "sha256": "89d0851d9aa2bfcebac2be63716980cc116cf509f18f009f872c0a6eb05c2c1c"
+    },
+    {
+      "archivo": "simulations/marvels-spider-man-2/index.html",
+      "bytes": 848,
+      "sha256": "717ae3e102a0e6676da1342abb8a02e17278def951e6200c20ca4388e02c7e61"
+    },
+    {
+      "archivo": "simulations/marvels-spider-man-2/logic/app.css",
+      "bytes": 438,
+      "sha256": "29dfdfe7201dcc5f1c3b389cb0f3e26ad040fad2c8112b54604a268b314be500"
+    },
+    {
+      "archivo": "simulations/marvels-spider-man-2/logic/app.js",
+      "bytes": 5820,
+      "sha256": "6728b195fcf6a2bf83d2d89626b6ad3c237e270eb00a8fc5722ee88c98cb01e5"
+    },
+    {
+      "archivo": "simulations/marvels-spider-man-miles-morales/index.html",
+      "bytes": 1021,
+      "sha256": "a60087c569f0fca9f5f3c57e2c75e85852bfbec18e73797bb1a939c5069a74d1"
+    },
+    {
+      "archivo": "simulations/marvels-spider-man-miles-morales/logic/app.css",
+      "bytes": 790,
+      "sha256": "73e84083cecfe2a2e011b73c92ea453955ab330cf43428a809b9cad4cfc9e53b"
+    },
+    {
+      "archivo": "simulations/marvels-spider-man-miles-morales/logic/app.js",
+      "bytes": 12065,
+      "sha256": "b58bc8d67a8545975c4f7b20ed91f97d46939ac98cb788d4314844338423f7d5"
+    },
+    {
+      "archivo": "simulations/minecraft/index.html",
+      "bytes": 970,
+      "sha256": "927a8e6b4d7f39575bf365af8ff8e1257e30fae1d3aa0155c47ac093b6eb01dd"
+    },
+    {
+      "archivo": "simulations/minecraft/logic/app.css",
+      "bytes": 616,
+      "sha256": "ff7d87b1528ef4c94bb167e1084eae432a886e436b37cf5380fc5f0951d4a4a5"
+    },
+    {
+      "archivo": "simulations/minecraft/logic/app.js",
+      "bytes": 7269,
+      "sha256": "17789c418c0c4159b0ba504638e4f73396b6ff2f8a339654cc740f29606343a1"
+    },
+    {
+      "archivo": "simulations/nba-2k27/index.html",
+      "bytes": 855,
+      "sha256": "fd9f692380dadc02d7f518c028d6ff3ed434b67566fdd87875f6b868fd72705d"
+    },
+    {
+      "archivo": "simulations/nba-2k27/logic/app.css",
+      "bytes": 397,
+      "sha256": "b7464153ae632e6703b4894602a8df43b032cb15fe7e08228598062c62636bf8"
+    },
+    {
+      "archivo": "simulations/nba-2k27/logic/app.js",
+      "bytes": 7588,
+      "sha256": "a8af9d6e69ca6c22de816c8ddef0aa92ece465ea0ea443f35512ade85be30dd2"
+    },
+    {
+      "archivo": "simulations/red-dead-redemption-2/index.html",
+      "bytes": 938,
+      "sha256": "3a9bbdb1e32dceee90a7273eb7c0d28695fa67f749871ca78456fcaab43926ac"
+    },
+    {
+      "archivo": "simulations/red-dead-redemption-2/logic/app.css",
+      "bytes": 242,
+      "sha256": "e422ac7b8984b78b30fabd1d7e3214b97d579e33743fa970216b554019393c59"
+    },
+    {
+      "archivo": "simulations/red-dead-redemption-2/logic/app.js",
+      "bytes": 6248,
+      "sha256": "0652b16b793b50a2b8ec24e78a71ecd5aeb6b8a320599f62f56e3e340b669755"
+    },
+    {
+      "archivo": "simulations/roblox/index.html",
+      "bytes": 932,
+      "sha256": "6f68289ce6fea14d51cca2632df5a9124d60cfe8246f1915b4b694959b8c0263"
+    },
+    {
+      "archivo": "simulations/roblox/logic/app.css",
+      "bytes": 438,
+      "sha256": "29dfdfe7201dcc5f1c3b389cb0f3e26ad040fad2c8112b54604a268b314be500"
+    },
+    {
+      "archivo": "simulations/roblox/logic/app.js",
+      "bytes": 5990,
+      "sha256": "420f61bba316035dc1cef6ffd9f4123c94059be93451fb23d954490ac26ee0b6"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/css/base.css",
+      "bytes": 36699,
+      "sha256": "e4daa75a4b50a962020212d9eac622a42c0307f163ff4b992aa8fe85d43ed1a7"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/css/boot.css",
+      "bytes": 12790,
+      "sha256": "8c9303ca6573a7d49d9533f283f41967b97a99ab36de340110d03e461f494ee9"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/css/browser.css",
+      "bytes": 7887,
+      "sha256": "552b1b634e0671c0de969f7111f6e12159c9aa4092ddb5cfeecd8f8748da4f6c"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/css/home.css",
+      "bytes": 47186,
+      "sha256": "61a9d201d1c9a3671739d179ee003b75c9da42ead43c89757e8109f5cea41971"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/css/library.css",
+      "bytes": 31080,
+      "sha256": "0b49d2ab9b2a8347402e56e75da5650165c5d911a94f7e5866a2f78fd1d25317"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/css/osk.css",
+      "bytes": 7773,
+      "sha256": "9fb525ee2580f56775ad8407b11a9105782ef36756b5c58d6634db97ab6c36e7"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/css/overlays.css",
+      "bytes": 61624,
+      "sha256": "52caa7707df68f9b99dc15684bc27262532cafde82504e15a6597dbcfdc0a378"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/css/quickmenu.css",
+      "bytes": 49241,
+      "sha256": "5fe8b771d453921997c48f8162fbb25f4e1924a6258e4e116f01cdbbfb97b980"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/css/settings.css",
+      "bytes": 14773,
+      "sha256": "e2bfde8384382c083c07c08e933c37648c645b8fd760becd0d55b363c2287430"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/css/setup.css",
+      "bytes": 11867,
+      "sha256": "337449efdf66a3d17cfed3b03a19d80cdc8b1ac0e79ac085bb0033a1495a255c"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/css/store.css",
+      "bytes": 15014,
+      "sha256": "636d3ae3198441446d2819711b69b54ec9160c54d8436b89fa44f198adcc7212"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/css/whatsnew.css",
+      "bytes": 9507,
+      "sha256": "0ec9f32088187e1b43fcceee6310cbdca20e1b02f5b032a88ecde406d27156fa"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/app.js",
+      "bytes": 28966,
+      "sha256": "f3d1193099cd549c5666f30ba35bdcd66b0af4003151494619d33d6394fe92d0"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/appearance.js",
+      "bytes": 4388,
+      "sha256": "b2aa033f4e54cc6298eb01edc8c07f9978302d7b152654586a9f11f8bd7fcc89"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/background.js",
+      "bytes": 5701,
+      "sha256": "c6962e0d813c20125a7e03a15bcbc3512816bd37978071298ad98f81f274d0d0"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/browser-bridge.js",
+      "bytes": 17453,
+      "sha256": "dbdc7518c64fc65ebeec3353f5aba06b6c70ffc1ee6c468d0c5512f607970850"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/browser-games.js",
+      "bytes": 14006,
+      "sha256": "f1143d7b043b47f02fcbef9714e9036682fcc5e8e39560b0f8146be0edc333b9"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/client-deterrents.js",
+      "bytes": 1785,
+      "sha256": "e41d69def6750cf8bd98cf4f92ed6dbbf2fb9f4665f461e511483851b8bfa459"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/debug.js",
+      "bytes": 18498,
+      "sha256": "2034d3dad595c7b12b185283a51d5c615d2d0757fa3514ed82253e40ab46ddf2"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/discord.js",
+      "bytes": 6286,
+      "sha256": "3f08fa9b5aa369be98c3b94a60d61fc75b199a340acb7d41e072f94292dd1880"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/dualsense.js",
+      "bytes": 4297,
+      "sha256": "598fad26b6919d225ca9a2a020301cfc1392671afb7e522715b099aaf3efea94"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/game-validation.js",
+      "bytes": 17799,
+      "sha256": "f1e652c99b92df09042934c9bc2958ec410a4076d035fad2c333e97e60930948"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/haptics.js",
+      "bytes": 4927,
+      "sha256": "5c2b72a7a0aa9c0fc813a0b6726ccc985acfc4c89141f99ca1fd907943ad37bb"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/i18n.js",
+      "bytes": 2901,
+      "sha256": "68d4c4c833f59df707ea121ee60a6e0377e9ac6a33a18e8e7e1b275176215f5a"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/icons.js",
+      "bytes": 32477,
+      "sha256": "e6f67233dda66b5d1170cf5c77e5c7c60715fee45c26781285fa96634f02e1e7"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/input.js",
+      "bytes": 17855,
+      "sha256": "741199cc42c8743786aa117ead2cc1c85ce5b951dc39048920722aa3a3213ba0"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/locales/de.js",
+      "bytes": 128604,
+      "sha256": "b92f9e12eb996bed3795f00464b605c9df5ebe131b8af54374df681e8927f21a"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/locales/es.js",
+      "bytes": 127439,
+      "sha256": "2dafb54a9b28211de39ec08bda166b2452d7956376b57ab77e0e861baf7cb422"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/locales/fr.js",
+      "bytes": 131453,
+      "sha256": "ee2b4262a43976613752600340f332e74147371a4fb5bd3218d88f91a730c1d1"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/locales/pt.js",
+      "bytes": 125515,
+      "sha256": "f039150a2021989bf1ba22ba61ab87c23f83bcb79902a5f9b1daf6de80be2db9"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/mobile-touch.js",
+      "bytes": 12795,
+      "sha256": "7afd200b2178b974951ae965294143c32bc7c6182e6a62f71f865f0921b722be"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/orientation-gate.js",
+      "bytes": 9043,
+      "sha256": "2c15652d680cb472ef44b87aeccaf86fed7cfb81ca67eca80b6b34f29b47ddfa"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/patchnotes.js",
+      "bytes": 9337,
+      "sha256": "233246e76a46bcc5a84be54bd3c2e004d0131f273fbb936efff4d6db0d1f1c66"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/perflog.js",
+      "bytes": 4409,
+      "sha256": "dd9db7b34057be25c2fd270d35a92e746ed17dbd3ee85c418b366c236258ac68"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/power.js",
+      "bytes": 4441,
+      "sha256": "59caf10235af07e5d58fc999d61265d8ef83c096b4c9bf4670c36b844137bb91"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/probe.js",
+      "bytes": 1705,
+      "sha256": "61499f0d4fec557e63a4adb13e47e31ee6911960367de17f1a92c0e65fe0be99"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/profiles.js",
+      "bytes": 5003,
+      "sha256": "e87aeab31cdcf6e2e303cb98942886bcc28dd54577b09638e8c9be1e31be25ec"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ps5icons.js",
+      "bytes": 140594,
+      "sha256": "e083f44628dd0d973c92461c5e25261141daa2c40b2f4bc4f49689a947c0533a"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ps5media.js",
+      "bytes": 2411,
+      "sha256": "b02660236c4afcb6417c34e0424bf0fb0a6a1e0be8aebb9d87499c865fe2024c"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/sound.js",
+      "bytes": 39923,
+      "sha256": "d0c71f4aa86050790432f6f78f980c9d32e5504d9af2e320b4e2fb234c23d433"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/state.js",
+      "bytes": 8779,
+      "sha256": "ed98d55f7a8b0a0e02410fd21e1d7a982ee2a4763df80cf29fd4a09591439ffd"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/steamfriends.js",
+      "bytes": 3639,
+      "sha256": "086af8281ff40264cae003d7cd317265ef0b0810b56ef1136e5726cc69a2d533"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/system.js",
+      "bytes": 20043,
+      "sha256": "d6beb9204376aaf6842f218950e6bed2828ba107044d96599116dfb75dfaeeb0"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/thememusic.js",
+      "bytes": 8842,
+      "sha256": "ff6841ecd547255b651b2ece240128db26c0e6d028d7e8d6317d6f48c5fb076c"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/achievements.js",
+      "bytes": 14073,
+      "sha256": "4cdaa79a741b3b1972716ffca90dac0f3b9224d1d4b2c9e9d9a792487a301ecf"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/avatar.js",
+      "bytes": 2878,
+      "sha256": "babed44880ad5843d3ebe49d3f1f402ab4806cbe611860881b5c5cda1c06684c"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/bootstage.js",
+      "bytes": 5112,
+      "sha256": "1e8612eca7ab0edcfbeb24f87831b4974b707356fc5956e309ac9d2f30fa1665"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/chat.js",
+      "bytes": 5963,
+      "sha256": "3a145ecd759599274aa6375bcd86450c12a507d2b1170613734e90ac2bdaded6"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/coldboot.js",
+      "bytes": 22065,
+      "sha256": "d96814c077c3e11abed939cd61a90bf3487b94f9e9c4b8b9cfe65fcbce4755b1"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/dialogs.js",
+      "bytes": 39196,
+      "sha256": "9302ddd910e4460b32ae44785c5590caf96a7401a0a2d251c025718439898582"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/downloads.js",
+      "bytes": 13289,
+      "sha256": "446b14b328f293d541f63e4efc7eef8f4c6718b5f7fd497f8e5e2b018b4832a8"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/explore.js",
+      "bytes": 21598,
+      "sha256": "3935844955ddae91c2b3dbef67c5b6cc20e9bdba11e6548e2791e8435c2f7b6b"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/filebrowser.js",
+      "bytes": 28435,
+      "sha256": "c9a737fa3f75409a579a98f3d3f4c4fd319f5ac5c558f2e34144cd432e8449c0"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/focusfx.js",
+      "bytes": 30752,
+      "sha256": "d3097e123a1b7fbfb57d0191ea96e340acf01ac5c58d21022f83e4c36c643d17"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/gameactions.js",
+      "bytes": 39117,
+      "sha256": "c0be179a71e1b7a5c0058bafbd963c405305511426598625741305f7adb00552"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/gamehub.js",
+      "bytes": 29377,
+      "sha256": "48ae88204531191443ad6d40f8ff6dc65df1c5ecd5b25edabd7f54bc264a2eb0"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/glyphs.js",
+      "bytes": 5367,
+      "sha256": "cbe75ae798fd30da192bd7db14bc7a7c255cefe6d6a22210e9e9d2440fa4fa46"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/herobg.js",
+      "bytes": 18537,
+      "sha256": "75fe1b3849e16df886ee89a62a8d03768fbf1578d1739d6ccf18f60ef9f2845d"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/lightbg.js",
+      "bytes": 8280,
+      "sha256": "c6023ce6fceffdaf7b094e284de80b2b116f502a53702337419187353b7be810"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/osk.js",
+      "bytes": 18137,
+      "sha256": "7230215b7126e06bea9ac341f3b94e54330d082d08cfe27477edf44ebb6def51"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/overlay.js",
+      "bytes": 19194,
+      "sha256": "0f28fefa177f29965f047c9e1aaf2495dc516a2bc37057eaef4cb3c56c34defa"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/pictures.js",
+      "bytes": 6632,
+      "sha256": "fc3b7631e897bdedfff92e346fe021aaee586b8d102df99fabd7d00c8bcd7ace"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/ps5light.js",
+      "bytes": 21516,
+      "sha256": "976ef43bfa97d13bf61209d92d25616037a86905e1a7b3e2d45b9738e146f832"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/ps5particles.js",
+      "bytes": 36054,
+      "sha256": "745b9716aeec3d185caac43457272d9c1960ee61350de8da4abe65fe3e985f63"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/psselect.js",
+      "bytes": 9516,
+      "sha256": "ab825c8812826acc1a3751e50e6d965f4c3c75de5eb4dd1ab19ac661ef0debd4"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/ripple.js",
+      "bytes": 15681,
+      "sha256": "67d258776aa5cefad007021b90b36901819c7476cbc211b32028681b0be4ae28"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/rows.js",
+      "bytes": 6965,
+      "sha256": "2a435643929e36749dfcfcda7a1b1461b03f1c3b9bff91427c8f64a4007ef7d1"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/sgdbkey.js",
+      "bytes": 3130,
+      "sha256": "d49816959e8c68cbd0f20db535a19455d90e74b71861d01d490c5b47a518c68e"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/slider.js",
+      "bytes": 2951,
+      "sha256": "75e0469e6f9ad0c9bd1dadac9fbfbe29e5f07d661d200975e6e36e9b0a6f9938"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/steamgriddb.js",
+      "bytes": 16313,
+      "sha256": "beb81e262ba582a99895db015e0f552dae1379ceb91aef3028078fdb86cc1ebd"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/tiles.js",
+      "bytes": 7208,
+      "sha256": "223436a886463bb805d37bc65b33bf8f8ea47dc027957744e99ea0cd083cb94c"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/toast.js",
+      "bytes": 13649,
+      "sha256": "5938a63b008fcbcdcb64d5807f0288cd474d90f8e3f79b827b6b8cfaf190f9c9"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/webpointer.js",
+      "bytes": 8539,
+      "sha256": "74cf552f0abe98742e5bfa5ac827d5601216cac351989621f43a3ec59a139499"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/ui/whatsnew.js",
+      "bytes": 7231,
+      "sha256": "0ff7b75c355e741badba753c1588edf2fa6087946d20a0e5f202ba7aa2025dd6"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/updates.js",
+      "bytes": 3257,
+      "sha256": "b0d2ffe1fff84165d707606db501454effef311e0eb787f6003a7a3859be47c1"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/util.js",
+      "bytes": 5107,
+      "sha256": "4c0a1135e9f7965cc7a9c4fe979d919815156f5a7b928ae7b4e6d5766e336dfd"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/views/boot.js",
+      "bytes": 18022,
+      "sha256": "77eaeaaf72fd4dc2d4d983ca99b6967f5c9d3526bd57e0381012eade8555a6a5"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/views/captureEncoders.js",
+      "bytes": 9018,
+      "sha256": "b54c120446bebe59d8dce9111d56bf21ca3c2815a47b97ad0ee5642df1f920e0"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/views/downloads.js",
+      "bytes": 10930,
+      "sha256": "2dd9ec65d1b74ab25f20ce133758e8a4e035b6ea89d37897c1491d13c768fe39"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/views/emulators.js",
+      "bytes": 9515,
+      "sha256": "3042d9199b04cd726e9fd62f4f8fe74e0fd41ba2beec20179fda4e344319d3c7"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/views/gallery.js",
+      "bytes": 34080,
+      "sha256": "3fcc1a4b7d737a101c66ea8b8f926e549e15ce5f004d94294926e25e2a2198b3"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/views/guide.js",
+      "bytes": 9417,
+      "sha256": "0daafb6d9ea62901ab94a8bd6ed4dd0cbb4af80c125a9ac69795a9f6a3515622"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/views/home.js",
+      "bytes": 50156,
+      "sha256": "fc10ce20e23ea7f87059796867c141aef56adad0e1d416acb74aa499095a01e8"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/views/hub.js",
+      "bytes": 5467,
+      "sha256": "82794c7ac4d43466de8806391915b1d503c3b84b116bb5a074b83ea003d530b2"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/views/library.js",
+      "bytes": 26018,
+      "sha256": "f6b8cada9f9d1f97dec9874d0dfde241c73650bdd9d8b331311947191d15a39a"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/views/quickmenu.js",
+      "bytes": 102122,
+      "sha256": "b50c6efd9e51c7ec40bb6314654b2fc1e9b9057d578c037c6320112ee2d7559a"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/views/search.js",
+      "bytes": 6632,
+      "sha256": "886d1de53f89ddedad12ca196a80d16ae8a1825829bf4d8bd9805380395411e1"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/views/settings.js",
+      "bytes": 21000,
+      "sha256": "e662326d72cac80453c72b0baa9cedb63e0be1b1e8c3480a45125bcca255fc51"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/views/settingsSchema.js",
+      "bytes": 68995,
+      "sha256": "d3aec94ed94002c6c27765c059a459cc7ab6f3fd0cf12c73980697f8635029b3"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/views/setup.js",
+      "bytes": 44343,
+      "sha256": "945e44e3a98b0327abe0734d7ca8453509831cfc76bd710777c27f7479a6b150"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/views/soundstore.js",
+      "bytes": 9954,
+      "sha256": "aaa1f186f1e5c5a546fba78e7faaa0bb4fd4b7ab69254121493370e60a0b6ca2"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/views/storage.js",
+      "bytes": 24322,
+      "sha256": "5c66653884be347fbb1a679b70d5863d159e7497aec426782b51ba59cfde44b1"
+    },
+    {
+      "archivo": "simulations/stray/dashboard/release-acc8b8135de9adc3edca/js/views/store.js",
+      "bytes": 55648,
+      "sha256": "e5dae64ae031f1209eeaf3667f4691d0fa47ffa33cf49601ccb1221c4fdd3ca0"
+    },
+    {
+      "archivo": "simulations/stray/index.html",
+      "bytes": 937,
+      "sha256": "7fe7f86eb5b6ca4586b9f38cc4fcda4b8f7628663b508fc6f9eb23452ac2131a"
+    },
+    {
+      "archivo": "simulations/stray/logic/app.css",
+      "bytes": 759,
+      "sha256": "19b8e68fc0989deeab1f117a8989ecdeb8e57e6a4e497b052071658da67d7ff8"
+    },
+    {
+      "archivo": "simulations/stray/logic/app.js",
+      "bytes": 5631,
+      "sha256": "572c407481b85ecdfbdd551b03a5b4c13231c7d13dabcfbf71ced9780e67d393"
+    },
+    {
+      "archivo": "simulations/the-last-of-us-part-ii-remastered/index.html",
+      "bytes": 1009,
+      "sha256": "a5ea7014800165dbc1c4f789c4b522dc769f545a3cf6df4191f9a11f72cf5ead"
+    },
+    {
+      "archivo": "simulations/the-last-of-us-part-ii-remastered/logic/app.css",
+      "bytes": 438,
+      "sha256": "29dfdfe7201dcc5f1c3b389cb0f3e26ad040fad2c8112b54604a268b314be500"
+    },
+    {
+      "archivo": "simulations/the-last-of-us-part-ii-remastered/logic/app.js",
+      "bytes": 5843,
+      "sha256": "009bb42e84b6f7cc32645a44b0abef6586b0230d725e46a24972fbd51fadd222"
+    },
+    {
+      "archivo": "simulations/uncharted-4-a-thiefs-end/index.html",
+      "bytes": 1037,
+      "sha256": "613de6313876fbddc01f29882ece21bdf76cc5aa6edd45a143d869b8e615ec57"
+    },
+    {
+      "archivo": "simulations/uncharted-4-a-thiefs-end/logic/app.css",
+      "bytes": 790,
+      "sha256": "73e84083cecfe2a2e011b73c92ea453955ab330cf43428a809b9cad4cfc9e53b"
+    },
+    {
+      "archivo": "simulations/uncharted-4-a-thiefs-end/logic/app.js",
+      "bytes": 5641,
+      "sha256": "2a7c11b8c8965b6bf93fdd38b3c712caf870df8317827318c3c3ce19fcbc782a"
+    },
+    {
+      "archivo": "validationindex.html",
+      "bytes": 1675,
+      "sha256": "e9828ecbecf5ae58e23bc89c8668f52cc4b5a9addeb62dbbfa9300d9ef57a30e"
+    }
+  ],
+  "rea_stray_semantico": {
+    "id_evidencia": "ev_d35fc022e3ce4883da971ab1518d7f8c75bb99885c8ad93057367285602aba9e",
+    "estadisticas": {
+      "relevant_files": 1,
+      "nested_asar_containers": 0,
+      "text_bytes_read": 5631,
+      "invalid_utf8_files": 0,
+      "parsed_javascript_files": 1,
+      "skipped_javascript_files": 0,
+      "visited_ast_nodes": 1161,
+      "findings": 1,
+      "modules": 0,
+      "parse_failures": 0
+    },
+    "rutas": {
+      "sources_seen": 1,
+      "sources_retained": 1,
+      "route_patterns": 0,
+      "occurrences": 0,
+      "unanchored_literals_excluded": 0
+    }
+  }
+}
