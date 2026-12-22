@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; img-src 'self' data:; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'; frame-src 'none'"
+    />
+    <meta name="theme-color" content="#0b0c13" />
+    <title>Emu · Arcade</title>
+    <link rel="stylesheet" href="css/estilos.css" />
+    <script defer src="js/arte.js"></script>
+    <script defer src="js/juegos.js"></script>
+    <script defer src="js/biblioteca.js"></script>
+    <script defer src="js/mando.js"></script>
+  </head>
+  <body>
+    <header>
+      <strong class="marca"><i></i>emu</strong>
+      <nav aria-label="Colección">
+        <button aria-pressed="true" id="todos">Biblioteca</button
+        ><button aria-pressed="false" id="favoritos">Favoritos</button>
+      </nav>
+      <button id="buscar" aria-label="Buscar juegos" aria-expanded="false">
+        <span class="lupa"></span>
+      </button>
+      <time id="hora"></time
+      ><button id="avatar" aria-label="Perfil y ajustes">J</button>
+    </header>
+    <main>
+      <div id="buscador" hidden>
+        <input
+          type="search"
+          id="consulta"
+          aria-label="Título o género"
+          placeholder="Buscar por título o género…"
+          maxlength="80"
+        /><button id="cerrarBusqueda">Cerrar</button>
+      </div>
+      <section id="portada" aria-labelledby="titulo">
+        <canvas id="fondo" width="640" height="320" aria-hidden="true"></canvas>
+        <div class="ficha">
+          <span id="genero"></span>
+          <h1 id="titulo"></h1>
+          <p id="descripcion"></p>
+          <div class="acciones">
+            <button id="jugar" class="principal">
+              <i class="triangulo"></i>Jugar
+            </button>
+            <button
+              id="guardar"
+              class="redondo"
+              aria-label="Favorito"
+              aria-pressed="false"
+            >
+              ♡
+            </button>
+            <button
+              id="info"
+              class="redondo"
+              aria-label="Controles y actividad"
+            >
+              i
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="coleccion" aria-labelledby="seccion">
+        <h2 id="seccion">Mis juegos</h2>
+        <div id="lista"></div>
+        <div hidden id="vacio">
+          <p role="status"></p>
+          <button class="principal" id="restablecer">Ver biblioteca</button>
+        </div>
+      </section>
+    </main>
+    <dialog id="ajustes" aria-labelledby="perfil">
+      <form id="preferencias">
+        <h2 id="perfil">Perfil local</h2>
+        <label
+          >Nombre<input
+            id="nombre"
+            maxlength="20"
+            required
+            pattern=".*\S.*"
+            autocomplete="off"
+        /></label>
+        <label class="opcion"
+          ><input id="audio" type="checkbox" /> Efectos de sonido</label
+        >
+        <p id="aviso">
+          El perfil, los favoritos y los resultados se guardan en este
+          navegador.
+        </p>
+        <div class="acciones">
+          <button class="principal">Guardar</button
+          ><button type="button" data-cerrar>Cancelar</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="detalles" aria-labelledby="nombreJuego">
+      <h2 id="nombreJuego"></h2>
+      <p id="instrucciones"></p>
+      <p id="actividad"></p>
+      <button data-cerrar class="principal">Volver</button>
+    </dialog>
+    <dialog id="partida" aria-label="Partida">
+      <div class="barra">
+        <strong id="sesion"></strong
+        ><output id="puntos" aria-live="off"></output
+        ><button id="pausa">Pausa</button><button id="salir">Salir</button>
+      </div>
+      <div class="pantalla">
+        <canvas
+          width="600"
+          height="360"
+          id="juego"
+          aria-label="Zona de juego"
+        ></canvas>
+        <div id="capa">
+          <h2 id="estado"></h2>
+          <p id="pista"></p>
+          <button id="continuar" class="principal">Empezar</button>
+        </div>
+      </div>
+      <div id="mandos">
+        <button data-tecla="ArrowLeft" aria-label="Izquierda">←</button
+        ><button data-tecla="ArrowRight" aria-label="Derecha">→</button
+        ><button data-tecla="Space" id="accion">Saltar</button>
+      </div>
+    </dialog>
+    <noscript>Activá JavaScript para jugar en este navegador.</noscript>
+  </body>
+</html>

@@ -1,0 +1,484 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  color-scheme: dark;
+  --tinta: #0b0c13;
+  --acento: #bcfc64;
+  --borde: #ffffff33;
+  --margen: clamp(22px, 6vw, 110px);
+}
+[hidden] {
+  display: none !important;
+}
+/* 01 Página */
+body {
+  margin: 0;
+  min-height: 100vh;
+  font:
+    16px system-ui,
+    sans-serif;
+  color: white;
+  background: var(--tinta);
+}
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+button {
+  background: none;
+  border: 0;
+  font-weight: 650;
+  cursor: pointer;
+  padding: 0;
+}
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--acento);
+  outline-offset: 4px;
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+canvas {
+  display: block;
+  image-rendering: pixelated;
+}
+p {
+  color: #dfdfeb;
+  line-height: 1.55;
+}
+h1,
+h2,
+p {
+  margin: 0;
+}
+h2 {
+  font-size: 1.35rem;
+  letter-spacing: -0.03em;
+}
+/* 02 Cabecera */
+header,
+nav,
+.acciones,
+.barra,
+#mandos,
+#buscador,
+.opcion {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+header {
+  height: 84px;
+  padding: 0 var(--margen);
+  gap: 28px;
+}
+.marca {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font: bold italic 34px Arial;
+  letter-spacing: -2px;
+}
+.marca i {
+  display: block;
+  background: linear-gradient(
+    var(--acento) 25%,
+    transparent 25% 38%,
+    var(--acento) 38% 62%,
+    transparent 62% 75%,
+    var(--acento) 75%
+  );
+  transform: skew(-20deg);
+  width: 27px;
+  height: 25px;
+}
+nav {
+  margin-right: auto;
+  margin-left: 4vw;
+  gap: 30px;
+}
+nav button {
+  color: #a8a9bc;
+  font-size: 15px;
+  padding: 12px 0;
+  border-bottom: 2px solid transparent;
+}
+nav button[aria-pressed="true"] {
+  color: white;
+  border-color: var(--acento);
+}
+#buscar {
+  padding: 10px;
+}
+.lupa {
+  display: block;
+  width: 17px;
+  height: 17px;
+  border: 2px solid;
+  border-radius: 50%;
+  position: relative;
+}
+.lupa:after {
+  content: "";
+  position: absolute;
+  width: 9px;
+  height: 2px;
+  background: white;
+  right: -7px;
+  bottom: -3px;
+  transform: rotate(45deg);
+}
+time {
+  font-variant-numeric: tabular-nums;
+}
+#avatar {
+  width: 39px;
+  height: 39px;
+  border-radius: 50%;
+  background: #343052;
+  border: 1px solid #9287d5;
+  color: #e4dfff;
+}
+#buscador {
+  padding: 6px var(--margen) 16px;
+}
+input {
+  padding: 12px;
+  background: #10121d;
+  border: 1px solid var(--borde);
+  border-radius: 9px;
+}
+input:not([type="checkbox"]) {
+  width: 100%;
+  min-width: 0;
+}
+/* 03 Portada */
+#portada {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: clamp(390px, max(54vh, 33vw), 860px);
+  overflow: hidden;
+}
+#fondo,
+#portada:after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+  object-fit: cover;
+  object-position: 68% 56%;
+}
+#portada:after {
+  content: "";
+  z-index: -1;
+  background:
+    linear-gradient(
+      90deg,
+      #0b0c13 1%,
+      #0b0c13eb 18%,
+      #0b0c1399 36%,
+      transparent 63%
+    ),
+    linear-gradient(
+      0deg,
+      var(--tinta),
+      transparent 17%,
+      transparent 88%,
+      #0b0c1388
+    );
+}
+.ficha {
+  padding: 52px var(--margen);
+  width: 54%;
+}
+#genero {
+  color: var(--acento);
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+}
+h1 {
+  font: italic 1000 clamp(55px, 7vw, 130px) / 1.1 system-ui;
+  letter-spacing: -0.07em;
+  text-transform: uppercase;
+  margin: 10px 0 15px;
+}
+.ficha p {
+  max-width: 335px;
+  text-wrap: pretty;
+  font-size: 17px;
+}
+.acciones {
+  gap: 12px;
+  margin-top: 28px;
+}
+.principal,
+.redondo,
+.barra button,
+#mandos button {
+  height: 48px;
+  padding: 0 22px;
+  border-radius: 30px;
+  background: #ffffff14;
+  border: 1px solid var(--borde);
+}
+.principal {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 13px;
+  min-width: 143px;
+  background: var(--acento);
+  color: #0d1611;
+  font-weight: 750;
+  border: none;
+}
+.triangulo {
+  border: 8px solid transparent;
+  border-left: 13px solid;
+  border-right: none;
+}
+.redondo {
+  width: 48px;
+  padding: 0;
+  background: #181924a3;
+  font-size: 26px;
+}
+#info {
+  font: italic bold 22px Georgia;
+}
+#guardar[aria-pressed="true"] {
+  color: var(--acento);
+}
+button:hover:enabled {
+  filter: brightness(1.15);
+  border-color: white;
+}
+.principal:hover {
+  background: white;
+}
+/* 04 Colección */
+.coleccion {
+  padding: 25px var(--margen) 44px;
+}
+#lista {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 21px;
+}
+.tarjeta {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  border-radius: 12px;
+}
+.tarjeta canvas {
+  grid-column: 1/-1;
+  width: 100%;
+  aspect-ratio: 2.35;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.2s;
+}
+.tarjeta:hover canvas {
+  transform: translateY(-3px);
+}
+.tarjeta[aria-pressed="true"] canvas {
+  outline: 2px solid var(--acento);
+  outline-offset: 4px;
+}
+.tarjeta small {
+  font-weight: 500;
+  color: #aaabbc;
+}
+#vacio p {
+  margin: 22px 0;
+}
+/* 05 Diálogos y partida */
+dialog {
+  background: #171925;
+  border: 1px solid var(--borde);
+  color: white;
+  border-radius: 21px;
+  width: min(410px, 92vw);
+  padding: 26px;
+}
+dialog::backdrop {
+  background: #05050ce8;
+}
+dialog p,
+dialog label {
+  margin: 18px 0;
+}
+label {
+  display: block;
+}
+label input[type="text"],
+#nombre {
+  margin-top: 8px;
+}
+input[type="checkbox"] {
+  accent-color: var(--acento);
+  width: 20px;
+  height: 20px;
+}
+#partida {
+  padding: 10px;
+  width: min(900px, 98vw, calc((100dvh - 142px) * 1.66 + 20px));
+  max-width: none;
+  max-height: 100dvh;
+  border-radius: 16px;
+}
+.barra,
+#mandos {
+  gap: 10px;
+  padding: 4px 0;
+}
+.barra strong {
+  margin-right: auto;
+}
+.barra button {
+  height: 37px;
+  padding: 0 13px;
+  font-size: 14px;
+}
+.pantalla {
+  position: relative;
+  margin: 6px 0;
+}
+#juego {
+  width: 100%;
+}
+#capa {
+  display: flex;
+  position: absolute;
+  inset: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #090a17ce;
+  padding: 10px;
+  text-align: center;
+}
+#capa p {
+  max-width: 420px;
+  margin: 10px auto 18px;
+}
+#mandos button {
+  flex: 1;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  font-size: 20px;
+}
+#mandos button:active {
+  background: #52566d;
+}
+#mandos #accion {
+  background: var(--acento);
+  color: #101114;
+  font-size: 16px;
+}
+@media (max-width: 760px) {
+  header {
+    gap: 16px;
+    height: auto;
+    flex-wrap: wrap;
+    padding-block: 14px 8px;
+  }
+  .marca {
+    margin-right: auto;
+  }
+  nav {
+    order: 1;
+    margin: 0;
+    width: 100%;
+  }
+  #portada {
+    align-items: end;
+    min-height: 0;
+    padding-top: 53vw;
+  }
+  #fondo {
+    height: 70vw;
+    object-position: 92% center;
+  }
+  #portada:after {
+    background: linear-gradient(
+      transparent 36vw,
+      #0b0c1380 53vw,
+      var(--tinta) 69vw
+    );
+  }
+  .ficha {
+    width: 100%;
+    padding: 0 var(--margen) 10px;
+  }
+  h1 {
+    font-size: clamp(42px, 12vw, 70px);
+    margin: 4px 0;
+  }
+  .ficha p {
+    font-size: 15px;
+  }
+  .acciones {
+    margin-top: 18px;
+  }
+  #lista {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+  .tarjeta {
+    grid-template-columns: 32% auto;
+    grid-template-rows: 1fr 1fr;
+    gap: 3px 19px;
+  }
+  .tarjeta canvas {
+    grid-column: 1;
+    grid-row: 1/3;
+    aspect-ratio: 1.8;
+  }
+  .tarjeta span {
+    align-self: end;
+  }
+  .tarjeta small {
+    align-self: start;
+  }
+}
+@media (max-width: 540px), (max-height: 470px) {
+  .barra {
+    gap: 5px;
+    font-size: 13px;
+  }
+  .barra button,
+  #mandos button {
+    padding: 0 9px;
+  }
+  #capa p {
+    font-size: 13px;
+    margin: 6px auto;
+  }
+  #capa .principal {
+    height: 37px;
+  }
+  #partida {
+    min-width: min(320px, 100vw);
+    padding: 6px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tarjeta canvas {
+    transition: none;
+  }
+}
