@@ -1,0 +1,49 @@
+{
+  "version": "rea-agents@7.1.0",
+  "alcance": "Emu/js",
+  "archivos": [
+    {
+      "path": "arte.js",
+      "sha256": "fe2556dfcf0a3aeb49a7ff2057385dc8abbe91c6737b962cfdd074a22c5f5af3",
+      "status": "complete"
+    },
+    {
+      "path": "biblioteca.js",
+      "sha256": "f425b3f5303fd5b241dda80a3f2267e27192d64d23d71f1e3d5c9af023ec3a8d",
+      "status": "complete"
+    },
+    {
+      "path": "juegos.js",
+      "sha256": "c2b5f3c8350875981b21e1c18663a4e9a817faed81a79ad37a09c9d58075b867",
+      "status": "complete"
+    },
+    {
+      "path": "mando.js",
+      "sha256": "3dd1a8f8ea30dde74674c2fe99a5b99ac37705b823051e3fe532b15c7354e770",
+      "status": "complete"
+    }
+  ],
+  "analisis": {
+    "relevant_files": 4,
+    "nested_asar_containers": 0,
+    "text_bytes_read": 27366,
+    "invalid_utf8_files": 0,
+    "parsed_javascript_files": 4,
+    "skipped_javascript_files": 0,
+    "visited_ast_nodes": 5380,
+    "findings": 2,
+    "modules": 0,
+    "parse_failures": 0
+  },
+  "rutas": {
+    "sources_seen": 4,
+    "sources_retained": 4,
+    "route_patterns": 0,
+    "occurrences": 0,
+    "unanchored_literals_excluded": 0
+  },
+  "almacenamiento": [
+    "call:localStorage.setItem",
+    "call:localStorage.getItem"
+  ]
+}
